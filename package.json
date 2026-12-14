@@ -1,0 +1,26 @@
+{
+  "name": "web3-env-doctor",
+  "version": "1.0.0",
+  "description": "Zero-dependency DevOps & Web3 environment diagnostics CLI (Foundry, Node, Python, Docker, EVM RPC health, and secret hygiene).",
+  "type": "module",
+  "bin": {
+    "web3-env-doctor": "./bin/web3-env-doctor.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/web3-env-doctor.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "web3",
+    "devops",
+    "foundry",
+    "ethereum",
+    "evm",
+    "cli",
+    "security"
+  ],
+  "license": "MIT"
+}
